@@ -1,0 +1,9 @@
+{
+  "name": "AP Rakshak - Disaster Management",
+  "description": "AI-powered Disaster Management and Early Warning System for Andhra Pradesh.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
